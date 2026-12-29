@@ -54,5 +54,4 @@ Improved sensor accuracy and calibration.
 Project Status
 Hardware prototype and basic monitoring functionality implemented.
 
-Author
-Dhruv Tiple
+
